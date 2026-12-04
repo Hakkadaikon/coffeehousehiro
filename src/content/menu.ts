@@ -71,11 +71,6 @@ export const MENU: MenuCategory[] = [
 		items: [
 			{ name: "エクアドル", sub: "ガラパゴス諸島", prices: [800, 1600] },
 			{
-				name: "ネパール",
-				sub: "ヒマラヤンスペシャル、アナエロビックナチュラル",
-				prices: [850, 1700],
-			},
-			{
 				name: "パナマ",
 				sub: "ゲイシャ、エル・パロマール農園",
 				prices: [500, 2200],
@@ -83,7 +78,14 @@ export const MENU: MenuCategory[] = [
 				sizes: ["20g", "100g"],
 				roasts: ["浅煎り"],
 			},
-			{ name: "東ティモール", sub: "", prices: [550, 1100], roasts: ["中煎り"] },
+			{
+				name: "東ティモール",
+				sub: "",
+				prices: [550, 1100],
+				roasts: ["中煎り"],
+				soldOut: "2027年入荷予定",
+			},
+			{ name: "タイ", sub: "メースアイ", prices: [550, 1100], roasts: ["中煎り"] },
 		],
 	},
 	{

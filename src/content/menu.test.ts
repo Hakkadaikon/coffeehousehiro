@@ -87,12 +87,13 @@ test("売り切れの品目は、補足行に再入荷の案内を出し、注�
 	);
 	const soldOut = MENU.flatMap((c) => c.items.filter((i) => i.soldOut !== undefined));
 	assert.ok(soldOut.some((i) => i.name === "ブルンジ"));
+	assert.ok(soldOut.some((i) => i.name === "東ティモール"));
 	const labels = catalog().map((i) => i.label);
 	for (const item of soldOut) assert.ok(!labels.some((l) => l.includes(item.name)), item.name);
 });
 
-test("スペシャルの東ティモールは ¥550 / ¥1,100、中煎りのみ", () => {
-	const item = catalog().find((i) => i.id === "スペシャル/東ティモール/");
+test("スペシャルのタイ(メースアイ)は ¥550 / ¥1,100、中煎りのみ", () => {
+	const item = catalog().find((i) => i.id === "スペシャル/タイ/メースアイ");
 	assert.deepEqual(item?.prices, [550, 1100]);
 	assert.deepEqual(item?.roasts, ["中煎り"]);
 });
